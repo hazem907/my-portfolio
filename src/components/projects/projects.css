@@ -1,0 +1,46 @@
+.projects_container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.projects_container .portfolio_item{
+    width:29%;
+    margin-bottom:50px;
+    background:var(--color-bg-varient);
+    border-radius:20px;
+    border:1px solid transparent;
+    padding:20px;
+    transition:var(--transition)
+
+}
+.portfolio_item:hover{
+    transform:scale(1.1)
+}
+.portfolio_item_img img{
+    width:100%;
+    border-radius:15px;
+
+}
+.portfolio_item_btns{
+    display:flex;
+    gap:20px;
+    margin-bottom:15px;
+
+}
+/* responsive */
+@media(max-width:1024px){
+    
+   .projects_container .portfolio_item{
+        width:44%;
+        
+    }
+}
+@media(max-width:600px){
+    
+   .projects_container .portfolio_item{
+        width:100%;
+        
+    }
+}
